@@ -31,4 +31,16 @@ https://developer.apple.com/augmented-reality/tools/
 
 The current ARKit version is 6.
 
+# Day #1: February 22, 2023
+
+Today's Tasks
+
+Needed a repository in GitHub. Created a Public project on GitHub. The project is empty for now.
+Needed a project wiki. Created this GitHub project wiki.
+Added GitHub credentials to XCode. Needed to get a Token from GitHub for XCode.
+Created an ARKit project in XCode.
+The default project put a black box on the surface.
+Needed to debug on a real iPhone via wifi. Configured Xcode to wirelessly debug.
+
+
 
