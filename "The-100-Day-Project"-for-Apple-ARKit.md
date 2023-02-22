@@ -14,6 +14,21 @@ The final outcome would be to have one interactive MR 3D artwork anywhere in the
 
 I'm a bit scared, but I'll take the project one day at a time 🤓
 
+#the100dayproject 
+#the100dayproject2023 
+
+The 100 Day Project site
+https://www.the100dayproject.org
+
+Substack newsletter
+https://the100dayproject.substack.com/about
+
+Instagram
+https://www.instagram.com/dothe100dayproject
+
+Facebook Group
+https://www.facebook.com/groups/the100dayprojectgroup
+
 ## Ecosystem
 
 I'm starting with a basic understanding of Apple's augmented reality ecosystem.
@@ -48,7 +63,8 @@ The current ARKit version is 6.
 
 ***
 
-## Day #1: February 22, 2023
+## 🌞 Day #1: February 22, 2023
+First baby step. I have set my Macbook, XCode, iPhone, GitHub, and the a basic SwiftUI RealityKit ARKit project to make my first MR object, a black box! Yeah! The black box next to the delicious Spanish Albarino wine glass is NOT real. The black box is a 3D digital object overlapping the real world on my desk.
 
 Today's Tasks
 
@@ -58,6 +74,15 @@ Today's Tasks
 * Created an ARKit project in XCode.
 * The default project put a black box on the surface.
 * Needed to debug on a real iPhone via wifi. Configured Xcode to wirelessly debug.
+
+![image](https://user-images.githubusercontent.com/3029630/220716696-981c797f-d28a-4a59-9d87-52d6541c82be.png)
+
+
+
+
+
+
+
 
 
 
