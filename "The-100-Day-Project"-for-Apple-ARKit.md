@@ -1,6 +1,22 @@
 # Welcome to the "The 100 Day Project" for Apple ARKit wiki!
 
-I'm planning to learn all about Apple ARKit in 100 days starting February 22, 2023.
+Today, February 22, 2023, I'm starting The 100 Day Project. 
+
+This project is a worldwide art project facilitated by my friend @lindsayjeanthomson. The project's purpose is to cultivate a daily art practice for 100 days and share our progress with the community. 
+
+As I am a "techno geek" and love technology and visual arts, I am embarking on something I have wanted to do for years: learn all I can to make Mix Reality (MR) 3D art. 
+
+Mixed Reality (MR) is a technology that blends the physical and digital worlds, allowing you to interact with both simultaneously. For example, you can create a digital 3D sculpture in the middle of your living room to touch and interact with. The iPhone screen, camera, and sensors are all that it's needed to make MR happen for the viewer. 
+
+This project will be challenging as it will combine mobile devices, computer code, digital 3D objects, and the real world around it. 
+
+I want to spend about 15 to 30 minutes daily on the project. 
+
+The final outcome would be to have one interactive MR 3D artwork anywhere in the world.
+
+I'm a bit scared, but I'll take the project one day at a time 🤓
+
+## Ecosystem
 
 I'm starting with a basic understanding of Apple's augmented reality ecosystem.
 
@@ -31,16 +47,19 @@ https://developer.apple.com/augmented-reality/tools/
 
 The current ARKit version is 6.
 
-# Day #1: February 22, 2023
+
+***
+
+## Day #1: February 22, 2023
 
 Today's Tasks
 
-Needed a repository in GitHub. Created a Public project on GitHub. The project is empty for now.
-Needed a project wiki. Created this GitHub project wiki.
-Added GitHub credentials to XCode. Needed to get a Token from GitHub for XCode.
-Created an ARKit project in XCode.
-The default project put a black box on the surface.
-Needed to debug on a real iPhone via wifi. Configured Xcode to wirelessly debug.
+* Needed a repository in GitHub. Created a Public project on GitHub. The project is empty for now.
+* Needed a project wiki. Created this GitHub project wiki.
+* Added GitHub credentials to XCode. Needed to get a Token from GitHub for XCode.
+* Created an ARKit project in XCode.
+* The default project put a black box on the surface.
+* Needed to debug on a real iPhone via wifi. Configured Xcode to wirelessly debug.
 
 
 
