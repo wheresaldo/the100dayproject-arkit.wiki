@@ -1,7 +1,5 @@
 # Welcome to the "The 100 Day Project" for Apple ARKit wiki!
 
-Today, February 22, 2023, I'm starting The 100 Day Project. 
-
 This project is a worldwide art project facilitated by my friend @lindsayjeanthomson. The project's purpose is to cultivate a daily art practice for 100 days and share our progress with the community. 
 
 As I am a "techno geek" and love technology and visual arts, I am embarking on something I have wanted to do for years: learn all I can to make Mix Reality (MR) 3D art. 
