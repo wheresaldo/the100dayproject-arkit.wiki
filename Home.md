@@ -15,11 +15,11 @@ Use the RealityKit framework to implement high-performance 3D simulation and ren
 https://developer.apple.com/documentation/realitykit/
 
 ### SceneKit
-SceneKit combines a high-performance rendering engine with a descriptive API for import, manipulation, and rendering of 3D assets. Unlike lower-level APIs such as Metal and OpenGL that require you to implement in precise detail the rendering algorithms that display a scene, SceneKit requires only descriptions of your scene’s contents and the actions or animations you want it to perform.
+SceneKit combines a high-performance rendering engine with a descriptive API for import, manipulation, and rendering of 3D assets. Unlike lower-level APIs such as Metal and OpenGL, which require you to implement in precise detail the rendering algorithms that display a scene, SceneKit requires only descriptions of your scene’s contents and the actions or animations you want it to perform.
 https://developer.apple.com/documentation/scenekit/
 
 ### QuickLook
-Built-in apps, such as Safari, Messages, Mail, News, and Notes, use Quick Look to display USDZ files of virtual objects in 3D or AR on iPhone and iPad. You can embed Quick Look views in your apps and websites to let users see incredibly detailed object renderings in a real-world surrounding with support for audio playback.
+Built-in apps, such as Safari, Messages, Mail, News, and Notes, use Quick Look to display USDZ files of virtual objects in 3D or AR on iPhone and iPad. You can embed Quick Look views in your apps and websites to let users see incredibly detailed object renderings in real-world surroundings with support for audio playback.
 https://developer.apple.com/augmented-reality/quick-look/
 
 ### Reality Composer
@@ -31,4 +31,4 @@ https://developer.apple.com/augmented-reality/tools/
 
 ### ARKit Versions
 
-Current ARKit version is 6.
+The current ARKit version is 6.
